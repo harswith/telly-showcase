@@ -5,6 +5,8 @@ place when you ad-lib, skip a line, or say it in your own words, and it never ta
 
 > Telly is in a private, invite-only preview. The source code is private; this page shows what it does and how it works.
 
+**Website:** [harswith.github.io/telly-showcase](https://harswith.github.io/telly-showcase/) (the site's source is in [`docs/`](docs/)).
+
 ![The teleprompter following a talk, with the word being read highlighted](screenshots/teleprompter.png)
 
 ## What it does

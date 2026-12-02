@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telly: the teleprompter that listens</title>
+  <meta name="description" content="Telly is a Windows teleprompter that follows your script as you speak. It floats over your slides, keeps your place when you ad-lib, and helps you rehearse.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#121318">
+  <meta property="og:title" content="Telly: the teleprompter that listens">
+  <meta property="og:description" content="A Windows teleprompter that follows your script as you speak.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/screens/teleprompter.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Telly home">
+        <img src="assets/mark.svg" alt="" width="28" height="28">
+        <span>Telly</span>
+        <span class="pill">Preview</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#rehearse">Rehearse</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#invite">Request an invite</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">For Windows · Private preview</p>
+          <h1>The teleprompter that <span class="grad">listens</span>.</h1>
+          <p class="lede">
+            Telly floats over your slides and follows your script as you speak. Skip a line, ad-lib, or say it in your
+            own words, and it keeps your place.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#invite">Request an invite</a>
+            <a class="btn btn-ghost" href="#features">See what it does</a>
+          </div>
+          <ul class="hero-points">
+            <li>Speech recognition runs on your PC</li>
+            <li>Hidden from screen sharing</li>
+            <li>Works with PowerPoint and Google Slides</li>
+          </ul>
+        </div>
+
+        <!-- Live demo: words light up as if someone were reading -->
+        <figure class="prompter" aria-label="A teleprompter following a speaker, word by word">
+          <div class="prompter-bar">
+            <span class="crumb">Opening <span aria-hidden="true">›</span> next: Results</span>
+            <span class="status"><span class="dot" aria-hidden="true"></span><span id="demo-status">Listening · 142 wpm</span></span>
+          </div>
+          <div class="prompter-view">
+            <span class="reading-mark" aria-hidden="true"></span>
+            <div class="prompter-text" id="demo-text">
+              <p>Good morning, everyone, and thank you for being here. We have a lot to cover, so let's get started.</p>
+              <p>Last quarter we set three goals: ship faster, listen to our customers, and hire well.</p>
+              <p>We shipped twice as often, and support tickets dropped by a third.</p>
+              <p>Here's what we learned, and where we're going next.</p>
+            </div>
+          </div>
+          <div class="prompter-progress" aria-hidden="true"><span id="demo-progress"></span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <p class="eyebrow">What it does</p>
+        <h2>Everything a presenter needs, nothing in the way.</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+            </div>
+            <h3>Follows your voice</h3>
+            <p>The highlight moves with you word by word. Go off script and Telly holds your place instead of guessing,
+              then picks you up when you come back.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Stays out of the way</h3>
+            <p>A translucent overlay that never steals focus, so your clicker keeps driving the slides. Click-through,
+              mirrored, any monitor, and invisible to screen sharing.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="m10 9 4 2-4 2V9Z"/></svg>
+            </div>
+            <h3>Moves with your slides</h3>
+            <p>Bring in a deck's speaker notes. Change slides in PowerPoint or Google Slides and the script follows,
+              or let Telly advance the slides as you read on.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="m8 15 3-4 3 2 4-6"/></svg>
+            </div>
+            <h3>Coaches your rehearsals</h3>
+            <p>A delivery score after every run, with your pace, pauses, filler words, the lines you skipped, and the
+              spots you keep missing.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 11h6M9 14h4"/></svg>
+            </div>
+            <h3>Answers in meetings</h3>
+            <p>Meeting mode hears a question in your call and puts a short suggested answer on your teleprompter. Off
+              until you turn it on.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>
+            </div>
+            <h3>Writes for the ear</h3>
+            <p>Templates, dictation, a readability check, tricky words to practise first, plainer wording, and a trim
+              helper to hit your time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshot showcase -->
+    <section class="section section-alt" id="rehearse">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Rehearse</p>
+          <h2>Practise like it's the real thing.</h2>
+          <p class="body">
+            Run your talk out loud and Telly keeps time, counts your fillers, and races you against your last run. When
+            you're done, "Practice what I missed" takes you straight to the lines that need work.
+          </p>
+          <ul class="checks">
+            <li>Memorize mode hides more of the script as you learn it</li>
+            <li>Drill one section at a time</li>
+            <li>Captions from your take, ready to share</li>
+          </ul>
+        </div>
+        <div class="shot">
+          <img src="assets/screens/present.png" width="1280" height="800" loading="lazy"
+               alt="Telly's Present page: the live script, playback controls and section timings">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="gallery">
+          <figure class="shot">
+            <img src="assets/screens/home.png" width="1280" height="800" loading="lazy"
+                 alt="Home: pick up where you left off, start from a template, or try the sample">
+            <figcaption>Home: start from a template, or pick up where you left off.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screens/write.png" width="1280" height="800" loading="lazy"
+                 alt="Write: the script editor with dictation and a check for hard-to-say sentences">
+            <figcaption>Write: dictate your script and check how it reads aloud.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-alt" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps to a talk you don't have to memorize.</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Bring your script</h3>
+            <p>Type it, dictate it, or open a Word document or a deck's speaker notes. Slides become sections.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Rehearse out loud</h3>
+            <p>Telly listens, follows, and tells you what to work on, run after run.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Present with confidence</h3>
+            <p>The teleprompter floats over your slides and keeps your place. Your audience never sees it.</p>
+          </li>
+        </ol>
+        <div class="engine">
+          <h3>Built around a sync engine, not a scroll bar.</h3>
+          <p>
+            Telly aligns what it hears with your script, weighted toward the words that matter, so "the" and "and"
+            never move you. It holds still when it's unsure, recovers after a long ad-lib, and recognises a sentence
+            said in your own words. Every change is measured against a test set of real talks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section" id="privacy">
+      <div class="wrap privacy">
+        <div class="shield" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow">Private by design</p>
+          <h2>Your words stay on your PC.</h2>
+          <p class="body">
+            Speech recognition runs offline. Telly never saves your audio, never logs your script or what it hears,
+            and the teleprompter is hidden from screen sharing. Meeting mode is the one online feature: it's off
+            until you add your own key and agree to exactly what is sent.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invite -->
+    <section class="section invite" id="invite">
+      <div class="wrap invite-card">
+        <img src="assets/mark.svg" alt="" width="56" height="56">
+        <h2>Telly is invite-only for now.</h2>
+        <p class="body">
+          We're opening it up slowly while we tune it on real talks. Want to try it? Reach out to the team on GitHub
+          and we'll get you set up.
+        </p>
+        <div class="cta-row center">
+          <a class="btn btn-primary" href="https://github.com/harswith">Contact us on GitHub</a>
+          <a class="btn btn-ghost" href="https://github.com/harswith/telly-showcase">See the project</a>
+        </div>
+        <p class="fine">For Windows 10 and 11 (64-bit)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top">
+        <img src="assets/mark.svg" alt="" width="22" height="22">
+        <span>Telly</span>
+      </a>
+      <p>Built by <a href="https://github.com/harswith">Harswith Buchireddy</a> and <a href="https://github.com/kkatcrypto">kkat</a>.</p>
+      <p class="muted">© 2026 Telly</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
