@@ -8,7 +8,7 @@ no script, in a meeting or an interview, it listens and suggests what to say.
 
 **Website:** [harswith.github.io/telly-showcase](https://harswith.github.io/telly-showcase/) (the site's source is in [`docs/`](docs/)).
 
-**Watch it:** [a one-minute demo](docs/assets/telly-demo.mp4), recorded straight from the app.
+**Watch it:** [the trailer](docs/assets/telly-trailer.mp4) (45 seconds; every app shot is recorded straight from Telly).
 
 **Want to try it?** Email [kkat.kutekat@gmail.com](mailto:kkat.kutekat@gmail.com).
 
