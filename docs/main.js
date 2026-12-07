@@ -186,3 +186,30 @@
     play();
   }
 })();
+
+// Contact: the address is put together here, not written in the page, to keep it away from spam bots. The form only opens the
+// visitor's own email app with the message filled in; this site sends nothing.
+(() => {
+  const links = document.querySelectorAll("a.email");
+  const address = links.length ? `${links[0].dataset.u}@${links[0].dataset.d}` : "";
+  for (const link of links) {
+    link.href = `mailto:${address}`;
+    link.textContent = address;
+  }
+
+  const form = document.getElementById("contact");
+  if (!form || !address) {
+    return;
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const topic = String(data.get("topic") || "");
+    const message = String(data.get("message") || "").trim();
+    const subject = `Telly invite${name ? ` for ${name}` : ""} (${topic})`;
+    const body = `${message || "I'd like to try Telly."}\n\n${name ? `${name}\n` : ""}Use: ${topic}`;
+    window.location.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+})();

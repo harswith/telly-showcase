@@ -30,6 +30,7 @@
       </a>
       <nav aria-label="Sections">
         <ul class="nav-links">
+          <li><a href="#demo">Demo</a></li>
           <li><a href="#features">Features</a></li>
           <li><a href="#answers">Live answers</a></li>
           <li><a href="#rehearse">Rehearse</a></li>
@@ -56,7 +57,7 @@
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#invite">Request an invite</a>
-            <a class="btn btn-ghost" href="#features">See what it does</a>
+            <a class="btn btn-ghost" href="#demo">Watch the demo</a>
           </div>
           <ul class="hero-points">
             <li>Speech recognition runs on your PC</li>
@@ -82,6 +83,21 @@
             </div>
           </div>
           <div class="prompter-progress" aria-hidden="true"><span id="demo-progress"></span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Demo video -->
+    <section class="section demo" id="demo">
+      <div class="wrap">
+        <p class="eyebrow">See it in action</p>
+        <h2>One minute with Telly.</h2>
+        <p class="body">A practice run read out loud, the score that comes after, and a live answer, recorded straight from the app.</p>
+        <figure class="video">
+          <video controls playsinline preload="none" poster="assets/telly-demo-poster.jpg" width="1280" height="800">
+            <source src="assets/telly-demo.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="assets/telly-demo.mp4">Download it</a> instead.
+          </video>
         </figure>
       </div>
     </section>
@@ -383,13 +399,30 @@
         <img src="assets/mark.svg" alt="" width="56" height="56">
         <h2>Telly is invite-only for now.</h2>
         <p class="body">
-          We're opening it up slowly while we tune it on real talks. Want to try it? Reach out to the team on GitHub
-          and we'll get you set up.
+          We're opening it up slowly while we tune it on real talks. Want to try it, or have a question? Write to us and
+          we'll get back to you.
         </p>
-        <div class="cta-row center">
-          <a class="btn btn-primary" href="https://github.com/harswith">Contact us on GitHub</a>
-          <a class="btn btn-ghost" href="https://github.com/harswith/telly-showcase">See the project</a>
-        </div>
+        <!-- Opens the visitor's own mail app with the message filled in; nothing is sent through this site. -->
+        <form class="contact" id="contact" novalidate>
+          <div class="contact-row">
+            <label>Your name<input name="name" autocomplete="name" required></label>
+            <label>What you'd use it for
+              <select name="topic">
+                <option>Presentations</option>
+                <option>Interviews</option>
+                <option>Meetings or sales calls</option>
+                <option>Videos</option>
+                <option>Something else</option>
+              </select>
+            </label>
+          </div>
+          <label>Message<textarea name="message" rows="4" placeholder="Hi! I'd like to try Telly for…"></textarea></label>
+          <div class="cta-row center">
+            <button class="btn btn-primary" type="submit">Email us</button>
+            <a class="btn btn-ghost" href="https://github.com/harswith/telly-showcase">See the project</a>
+          </div>
+          <p class="fine">Opens your email app. Or write to <a class="email" data-u="kkat.kutekat" data-d="gmail.com" href="#contact">us by email</a>.</p>
+        </form>
         <p class="fine">For Windows 10 and 11 (64-bit)</p>
       </div>
     </section>
