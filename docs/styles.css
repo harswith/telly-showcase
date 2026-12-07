@@ -1,20 +1,20 @@
-/* Telly website. Colors follow the app's Theme/Tokens.xaml: accent #2F5BD3 into violet #7B5CF0. */
+/* Telly website. Colors follow the app's Theme/Tokens.xaml: purple #6B46C1 into magenta #B346C1. */
 
 :root {
-  --bg: #121318;
-  --bg-alt: #17181f;
-  --surface: #1d1f27;
-  --surface-2: #252833;
-  --border: #2c2f3b;
+  --bg: #141219;
+  --bg-alt: #19161f;
+  --surface: #201c28;
+  --surface-2: #2a2533;
+  --border: #332c3d;
   --text: #f2f3f7;
   --text-2: #b4b8c6;
   --text-3: #7d8294;
-  --accent: #5b7cf0;
-  --accent-strong: #2f5bd3;
-  --violet: #8456f0;
+  --accent: #a98bf2;
+  --accent-strong: #6b46c1;
+  --violet: #b346c1;
   --on-accent: #ffffff;
-  --grad: linear-gradient(135deg, #3f63e0 0%, #8456f0 100%);
-  --glow: rgba(91, 108, 240, 0.28);
+  --grad: linear-gradient(135deg, #7a52d6 0%, #b346c1 100%);
+  --glow: rgba(140, 90, 230, 0.28);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
   --prompter-bg: rgba(38, 40, 48, 0.92);
   --prompter-said: #5d6170;
@@ -35,8 +35,8 @@
     --text: #15171e;
     --text-2: #4b5060;
     --text-3: #7a7f8f;
-    --accent: #2f5bd3;
-    --glow: rgba(91, 108, 240, 0.18);
+    --accent: #6b46c1;
+    --glow: rgba(140, 90, 230, 0.18);
     --shadow: 0 20px 50px rgba(30, 40, 80, 0.14);
   }
 }
@@ -103,8 +103,8 @@ p { margin: 0; }
 .glow {
   position: absolute; inset: -30% -10% auto; height: 620px; pointer-events: none;
   background:
-    radial-gradient(40% 50% at 70% 40%, rgba(132, 86, 240, 0.32), transparent 70%),
-    radial-gradient(35% 45% at 25% 30%, rgba(63, 99, 224, 0.28), transparent 70%);
+    radial-gradient(40% 50% at 70% 40%, rgba(179, 70, 193, 0.30), transparent 70%),
+    radial-gradient(35% 45% at 25% 30%, rgba(107, 70, 193, 0.32), transparent 70%);
   filter: blur(10px);
 }
 .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
@@ -153,7 +153,7 @@ h1 { font-size: clamp(2.6rem, 5.6vw, 4.4rem); font-weight: 700; letter-spacing: 
 .prompter-text .w { transition: color .25s ease; }
 .prompter-text .said { color: var(--prompter-said); }
 .prompter-text .now-sentence { color: var(--prompter-now); }
-.prompter-text .now { color: #6b8cff; }
+.prompter-text .now { color: #b79cff; }
 .prompter-progress { height: 3px; background: rgba(255, 255, 255, 0.06); }
 .prompter-progress span { display: block; height: 100%; width: 0; background: var(--grad); transition: width .3s linear; }
 
