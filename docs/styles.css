@@ -223,16 +223,44 @@ h1 { font-size: clamp(2.6rem, 5.6vw, 4.4rem); font-weight: 700; letter-spacing: 
 .footer-inner .muted { margin-left: auto; color: var(--text-3); }
 
 /* Responsive */
+/* Live answers demo */
+.answer-demo { margin: 0; border-radius: 16px; overflow: hidden; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
+.answer-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; font-size: 0.8rem; color: var(--text-3); border-bottom: 1px solid var(--border); }
+.answer-body { padding: 22px 24px 24px; min-height: 290px; }
+.heard { color: var(--text-3); font-size: 0.98rem; }
+.answer { color: var(--text); font-size: 1.22rem; line-height: 1.55; margin-top: 12px; min-height: 5.6em; }
+.answer .typing::after { content: ""; display: inline-block; width: 2px; height: 1.05em; margin-left: 2px; vertical-align: -0.15em; background: var(--accent); animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.grounded { color: #4ade80; font-size: 0.88rem; margin-top: 12px; transition: opacity .3s ease; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; transition: opacity .3s ease; }
+.chips span { font-size: 0.82rem; padding: 5px 12px; border-radius: 8px; background: var(--surface-2); color: var(--text-2); }
+.answer-demo.writing .grounded, .answer-demo.writing .chips { opacity: 0; }
+
+/* Who it's for */
+.people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.person { border-left: 3px solid var(--accent-strong); padding: 4px 0 4px 18px; }
+.person p { color: var(--text-2); margin-top: 6px; font-size: 0.97rem; }
+
+/* FAQ */
+.faq { max-width: 820px; }
+.faq details { border-bottom: 1px solid var(--border); padding: 18px 0; }
+.faq details:first-of-type { margin-top: 32px; border-top: 1px solid var(--border); }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; transition: transform .2s ease; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { color: var(--text-2); margin-top: 10px; max-width: 46em; }
+
 @media (max-width: 960px) {
   .hero { padding: 56px 0 72px; }
   .hero-grid, .split { grid-template-columns: 1fr; gap: 40px; }
-  .cards { grid-template-columns: repeat(2, 1fr); }
+  .cards, .people { grid-template-columns: repeat(2, 1fr); }
   .steps { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .nav-links { display: none; }
   .nav-inner .btn { margin-left: auto; }
-  .cards, .gallery { grid-template-columns: 1fr; }
+  .cards, .gallery, .people { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
   .privacy { grid-template-columns: 1fr; gap: 20px; }
   .prompter-view { height: 240px; padding: 0 18px 0 34px; }
