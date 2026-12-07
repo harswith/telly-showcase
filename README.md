@@ -94,4 +94,4 @@ PowerPoint · a Chrome extension for Google Slides · xUnit · GitHub Actions
 
 ## Team
 
-Built by Harswith Buchireddy ([@harswith](https://github.com/harswith)) and kkat ([@kkatcrypto](https://github.com/kkatcrypto)).
+Built by Harswith Buchireddy ([@harswith](https://github.com/harswith)) and Krish Aravind ([@kkatcrypto](https://github.com/kkatcrypto)).
