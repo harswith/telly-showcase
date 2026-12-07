@@ -123,3 +123,93 @@
   show(0);
   start();
 })();
+
+// The live answers demo: a question is heard, then an answer writes itself word by word, like Telly's Live answers page.
+(() => {
+  const demo = document.querySelector(".answer-demo");
+  const heard = document.getElementById("ans-heard");
+  const answer = document.getElementById("ans-text");
+  if (!demo || !heard || !answer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return; // No motion: the finished answer is already in the page.
+  }
+
+  const examples = [
+    [heard.textContent, answer.textContent],
+    ["“How did the support numbers change this quarter?”",
+      "They fell by about thirty percent. Most of that came from the new onboarding flow, which cut the setup questions people used to ask. I can send the breakdown after the call."],
+    ["“¿Cuál fue el mayor reto del proyecto?”",
+      "El mayor reto fue el plazo: teníamos seis semanas. Lo dividimos en entregas semanales y así llegamos a tiempo."],
+  ];
+  let example = 0;
+  let timer = 0;
+  let visible = true;
+
+  function play() {
+    window.clearTimeout(timer);
+    const [question, text] = examples[example];
+    const words = text.split(" ");
+    heard.textContent = question;
+    answer.innerHTML = "";
+    const typing = document.createElement("span");
+    typing.className = "typing";
+    answer.append(typing);
+    demo.classList.add("writing");
+    let i = 0;
+    const next = () => {
+      if (!visible) {
+        timer = window.setTimeout(next, 500);
+        return;
+      }
+      if (i < words.length) {
+        typing.textContent += (i ? " " : "") + words[i++];
+        timer = window.setTimeout(next, 70 + Math.random() * 60);
+      } else {
+        typing.className = "";
+        demo.classList.remove("writing");
+        example = (example + 1) % examples.length;
+        timer = window.setTimeout(play, 5200);
+      }
+    };
+    timer = window.setTimeout(next, 900); // a moment of "listening" first
+  }
+
+  if ("IntersectionObserver" in window) {
+    let started = false;
+    new IntersectionObserver((entries) => {
+      visible = entries.some((e) => e.isIntersecting);
+      if (visible && !started) {
+        started = true;
+        play();
+      }
+    }).observe(demo);
+  } else {
+    play();
+  }
+})();
+
+// Contact: the address is put together here, not written in the page, to keep it away from spam bots. The form only opens the
+// visitor's own email app with the message filled in; this site sends nothing.
+(() => {
+  const links = document.querySelectorAll("a.email");
+  const address = links.length ? `${links[0].dataset.u}@${links[0].dataset.d}` : "";
+  for (const link of links) {
+    link.href = `mailto:${address}`;
+    link.textContent = address;
+  }
+
+  const form = document.getElementById("contact");
+  if (!form || !address) {
+    return;
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const topic = String(data.get("topic") || "");
+    const message = String(data.get("message") || "").trim();
+    const subject = `Telly invite${name ? ` for ${name}` : ""} (${topic})`;
+    const body = `${message || "I'd like to try Telly."}\n\n${name ? `${name}\n` : ""}Use: ${topic}`;
+    window.location.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+})();

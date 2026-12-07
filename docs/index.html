@@ -4,13 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Telly: the teleprompter that listens</title>
-  <meta name="description" content="Telly is a Windows teleprompter that follows your script as you speak. It floats over your slides, keeps your place when you ad-lib, and helps you rehearse.">
+  <meta name="description" content="Telly is a Windows teleprompter that follows your script as you speak, and suggests answers when there's no script. It floats over your slides, keeps your place when you ad-lib, and helps you rehearse.">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#121318">
+  <meta name="theme-color" content="#141219">
   <meta property="og:title" content="Telly: the teleprompter that listens">
-  <meta property="og:description" content="A Windows teleprompter that follows your script as you speak.">
+  <meta property="og:description" content="A Windows teleprompter that follows your script as you speak, and suggests answers when there's no script.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/screens/teleprompter.png">
+  <meta property="og:url" content="https://harswith.github.io/telly-showcase/">
+  <meta property="og:image" content="https://harswith.github.io/telly-showcase/assets/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -26,10 +30,13 @@
       </a>
       <nav aria-label="Sections">
         <ul class="nav-links">
+          <li><a href="#demo">Demo</a></li>
           <li><a href="#features">Features</a></li>
+          <li><a href="#answers">Live answers</a></li>
           <li><a href="#rehearse">Rehearse</a></li>
           <li><a href="#how">How it works</a></li>
           <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
         </ul>
       </nav>
       <a class="btn btn-primary btn-sm" href="#invite">Request an invite</a>
@@ -46,16 +53,17 @@
           <h1>The teleprompter that <span class="grad">listens</span>.</h1>
           <p class="lede">
             Telly floats over your slides and follows your script as you speak. Skip a line, ad-lib, or say it in your
-            own words, and it keeps your place.
+            own words, and it keeps your place. No script? In a meeting or an interview, it listens and suggests what to say.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#invite">Request an invite</a>
-            <a class="btn btn-ghost" href="#features">See what it does</a>
+            <a class="btn btn-ghost" href="#demo">Watch the demo</a>
           </div>
           <ul class="hero-points">
             <li>Speech recognition runs on your PC</li>
-            <li>Hidden from screen sharing</li>
+            <li>English and Spanish, and 15 accents</li>
             <li>Works with PowerPoint and Google Slides</li>
+            <li>On your phone, too</li>
           </ul>
         </div>
 
@@ -75,6 +83,21 @@
             </div>
           </div>
           <div class="prompter-progress" aria-hidden="true"><span id="demo-progress"></span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Demo video -->
+    <section class="section demo" id="demo">
+      <div class="wrap">
+        <p class="eyebrow">See it in action</p>
+        <h2>One minute with Telly.</h2>
+        <p class="body">A practice run read out loud, the score that comes after, and a live answer, recorded straight from the app.</p>
+        <figure class="video">
+          <video controls playsinline preload="none" poster="assets/telly-demo-poster.jpg" width="1280" height="800">
+            <source src="assets/telly-demo.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="assets/telly-demo.mp4">Download it</a> instead.
+          </video>
         </figure>
       </div>
     </section>
@@ -121,24 +144,117 @@
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 11h6M9 14h4"/></svg>
             </div>
-            <h3>Answers in meetings</h3>
-            <p>Meeting mode hears a question in your call and puts a short suggested answer on your teleprompter. Off
-              until you turn it on.</p>
+            <h3>Answers when there's no script</h3>
+            <p>In a meeting, interview or sales call, Telly hears the question and suggests what to say, drawn from your
+              own notes. Off until you turn it on.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>
             </div>
-            <h3>Writes for the ear</h3>
-            <p>Templates, dictation, a readability check, tricky words to practise first, plainer wording, and a trim
-              helper to hit your time.</p>
+            <h3>Writes with you</h3>
+            <p>Templates and dictation, then AI help when you want it: sound more natural, more formal or more relaxed,
+              a stronger opening, how to say hard names, or the whole script in another language.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c1 3.5 3.5 6 7 7.5"/><path d="M11 5c-1 4-3.5 7-7 8.5"/><path d="m13 21 4.5-10L22 21M14.5 18h6"/></svg>
+            </div>
+            <h3>Hears English and Spanish</h3>
+            <p>Both at once, even when people switch mid-conversation, and fifteen English accents. A translator shows
+              what they say in your language and helps you answer in theirs.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+            </div>
+            <h3>On your phone</h3>
+            <p>Scan a code and your phone becomes a second screen and a remote for your PC. An Android app that follows
+              your script on its own is in the works.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 9v6M9 6v12M13 9v6M17 4v16M21 10v4"/></svg>
+            </div>
+            <h3>Lets you hear yourself</h3>
+            <p>Record a practice run and play it back, if you choose to. It stays on your PC and is gone when you close
+              Telly, unless you save it.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Who it's for -->
+    <section class="section section-alt" id="who">
+      <div class="wrap">
+        <p class="eyebrow">Who it's for</p>
+        <h2>Anyone who has to talk and wants to get it right.</h2>
+        <div class="people">
+          <div class="person"><h3>Presenters</h3><p>Keynotes, all-hands, sales decks. Your notes over your slides, and your place kept.</p></div>
+          <div class="person"><h3>Job seekers</h3><p>Practice likely questions out loud, then get a nudge from your own notes in the real interview.</p></div>
+          <div class="person"><h3>Creators</h3><p>Read to the camera, not to a page. Put the words under your webcam and look at your viewers.</p></div>
+          <div class="person"><h3>Students and teachers</h3><p>Class talks, lectures and speeches, with a coach that tells you where you rushed.</p></div>
+          <div class="person"><h3>Bilingual teams</h3><p>English and Spanish in the same call, with a translator for everything else.</p></div>
+          <div class="person"><h3>Nervous speakers</h3><p>Lose your place and Telly finds it. Lose the thread and "Catch up" tells you where you are.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live answers -->
+    <section class="section" id="answers">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Live answers</p>
+          <h2>When there's no script, Telly listens.</h2>
+          <p class="body">
+            Tell Telly what the call is about and a little about yourself. When someone asks a question, a short answer
+            you can say in your own words shows up, marked when it comes from your notes and when you should check it.
+          </p>
+          <ul class="checks">
+            <li>Shorter, more detail, or another way: with an example, simpler, as a story</li>
+            <li>"Catch up" sums up the conversation when you lose the thread</li>
+            <li>"Ask them" suggests good questions to ask back</li>
+            <li>Reads a question, code or a slide on your screen when you ask it to</li>
+            <li>Works with your own key from Anthropic, OpenAI, Google and others</li>
+          </ul>
+        </div>
+        <!-- Live demo: a question is heard and an answer writes itself, like Telly's Live answers page -->
+        <figure class="answer-demo" aria-label="Telly hears a question in a call and writes a short answer">
+          <div class="answer-bar">
+            <span>Live answers</span>
+            <span class="status"><span class="dot" aria-hidden="true"></span>Listening to the call</span>
+          </div>
+          <div class="answer-body">
+            <p class="heard" id="ans-heard">“So what would you say your biggest strength is?”</p>
+            <p class="answer" id="ans-text">I'd say it's turning messy problems into clear plans. At my last job I took over a launch that was two months behind, broke it into weekly goals, and we shipped on time.</p>
+            <p class="grounded" id="ans-grounded">From your notes</p>
+            <div class="chips" aria-hidden="true">
+              <span>Shorter</span><span>More detail</span><span>Another way ▾</span><span>Copy</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap split">
+        <div class="shot">
+          <img src="assets/screens/translate.png" width="1280" height="800" loading="lazy"
+               alt="The translator beside the answers: what they say, translated, and a box to say something back in their language">
+        </div>
+        <div>
+          <p class="eyebrow">Translator</p>
+          <h2>Talk across languages.</h2>
+          <p class="body">
+            Switch on the translator and every sentence they say shows up in your language as it's heard. Type what you
+            want to say, pick their language, and read it out.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- Screenshot showcase -->
-    <section class="section section-alt" id="rehearse">
+    <section class="section" id="rehearse">
       <div class="wrap split">
         <div>
           <p class="eyebrow">Rehearse</p>
@@ -148,14 +264,15 @@
             you're done, "Practice what I missed" takes you straight to the lines that need work.
           </p>
           <ul class="checks">
+            <li>A delivery score after every run, and your pace section by section</li>
+            <li>Record a run and hear yourself, if you want to</li>
             <li>Memorize mode hides more of the script as you learn it</li>
-            <li>Drill one section at a time</li>
-            <li>Captions from your take, ready to share</li>
+            <li>Drill one section at a time, and practice the questions they may ask</li>
           </ul>
         </div>
         <div class="shot">
-          <img src="assets/screens/present.png" width="1280" height="800" loading="lazy"
-               alt="Telly's Present page: the live script, playback controls and section timings">
+          <img src="assets/screens/practice.png" width="1280" height="800" loading="lazy"
+               alt="Telly's Practice page after a run: a delivery score of 98, pace by section, and a recording to play back">
         </div>
       </div>
     </section>
@@ -165,13 +282,23 @@
         <div class="gallery">
           <figure class="shot">
             <img src="assets/screens/home.png" width="1280" height="800" loading="lazy"
-                 alt="Home: pick up where you left off, start from a template, or try the sample">
-            <figcaption>Home: start from a template, or pick up where you left off.</figcaption>
+                 alt="Home: two choices, use a script or get live answers, with a few tools under each">
+            <figcaption>Home: use a script, or get live answers.</figcaption>
           </figure>
           <figure class="shot">
             <img src="assets/screens/write.png" width="1280" height="800" loading="lazy"
-                 alt="Write: the script editor with dictation and a check for hard-to-say sentences">
-            <figcaption>Write: dictate your script and check how it reads aloud.</figcaption>
+                 alt="Script: the editor with AI help open beside it">
+            <figcaption>Script: write it yourself, with AI help when you want it.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screens/present.png" width="1280" height="800" loading="lazy"
+                 alt="Present: the live script following the speaker, on pace with their last run">
+            <figcaption>Present: the script follows you, and shows if you're on pace.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screens/answers.png" width="1280" height="800" loading="lazy"
+                 alt="Live answers: a question from the call, a suggested answer from the presenter's notes, and likely follow-up questions">
+            <figcaption>Live answers: from your notes, with what they may ask next.</figcaption>
           </figure>
         </div>
       </div>
@@ -220,11 +347,49 @@
           <p class="eyebrow">Private by design</p>
           <h2>Your words stay on your PC.</h2>
           <p class="body">
-            Speech recognition runs offline. Telly never saves your audio, never logs your script or what it hears,
-            and the teleprompter is hidden from screen sharing. Meeting mode is the one online feature: it's off
-            until you add your own key and agree to exactly what is sent.
+            Speech recognition runs offline. Telly never logs your script or what it hears, and keeps a recording only
+            when you ask it to. It can hide itself from screen sharing. The AI features are off until you add your own
+            key, and each one says what it sends before it sends anything.
           </p>
         </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="wrap faq">
+        <p class="eyebrow">Questions</p>
+        <h2>Good to know.</h2>
+        <details>
+          <summary>Does it work without the internet?</summary>
+          <p>Following your script does: speech recognition runs on your PC. You download a speech model once, and then it
+            works offline. Live answers, AI writing help and the translator need the internet, because an AI service writes them.</p>
+        </details>
+        <details>
+          <summary>Which AI does it use?</summary>
+          <p>The one you choose, with your own key: Anthropic's Claude by default, or OpenAI, Google Gemini, OpenRouter, Groq,
+            Mistral, DeepSeek, xAI or any OpenAI-compatible service. Nothing is sent until you add a key and turn a feature on.</p>
+        </details>
+        <details>
+          <summary>Can people on my call see Telly?</summary>
+          <p>Telly can hide itself from screen sharing, so the people you share your screen with don't see your script. The
+            live answers page and its pop-out window stay visible on purpose, so nobody is misled about having help.</p>
+        </details>
+        <details>
+          <summary>What languages and accents does it understand?</summary>
+          <p>English and Spanish, one at a time or both at once, and fifteen English accents, from American and British to
+            Indian, African and Caribbean. The translator covers more than a dozen languages.</p>
+        </details>
+        <details>
+          <summary>Is my audio saved?</summary>
+          <p>No, unless you switch on "Record my practice", and even then it stays on your PC and is gone when you close
+            Telly unless you save it. Telly never logs your script or what it hears.</p>
+        </details>
+        <details>
+          <summary>Does it run on a Mac or a phone?</summary>
+          <p>Telly is for Windows 10 and 11. Your phone can already be a second screen and remote for it, and a first
+            Android app that follows your script by itself is in the works.</p>
+        </details>
       </div>
     </section>
 
@@ -234,13 +399,30 @@
         <img src="assets/mark.svg" alt="" width="56" height="56">
         <h2>Telly is invite-only for now.</h2>
         <p class="body">
-          We're opening it up slowly while we tune it on real talks. Want to try it? Reach out to the team on GitHub
-          and we'll get you set up.
+          We're opening it up slowly while we tune it on real talks. Want to try it, or have a question? Write to us and
+          we'll get back to you.
         </p>
-        <div class="cta-row center">
-          <a class="btn btn-primary" href="https://github.com/harswith">Contact us on GitHub</a>
-          <a class="btn btn-ghost" href="https://github.com/harswith/telly-showcase">See the project</a>
-        </div>
+        <!-- Opens the visitor's own mail app with the message filled in; nothing is sent through this site. -->
+        <form class="contact" id="contact" novalidate>
+          <div class="contact-row">
+            <label>Your name<input name="name" autocomplete="name" required></label>
+            <label>What you'd use it for
+              <select name="topic">
+                <option>Presentations</option>
+                <option>Interviews</option>
+                <option>Meetings or sales calls</option>
+                <option>Videos</option>
+                <option>Something else</option>
+              </select>
+            </label>
+          </div>
+          <label>Message<textarea name="message" rows="4" placeholder="Hi! I'd like to try Telly for…"></textarea></label>
+          <div class="cta-row center">
+            <button class="btn btn-primary" type="submit">Email us</button>
+            <a class="btn btn-ghost" href="https://github.com/harswith/telly-showcase">See the project</a>
+          </div>
+          <p class="fine">Opens your email app. Or write to <a class="email" data-u="kkat.kutekat" data-d="gmail.com" href="#contact">us by email</a>.</p>
+        </form>
         <p class="fine">For Windows 10 and 11 (64-bit)</p>
       </div>
     </section>
